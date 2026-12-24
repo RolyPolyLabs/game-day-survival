@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jk7p0ovphkr1"
-path="res://.godot/imported/ce034b87-fe7e-485b-a80d-ebfe29790d4c.png-d646f8161d1996dde5b08b0ed1cd95c3.ctex"
+uid="uid://bsr8mxmv1efst"
+path="res://.godot/imported/Walk_Side.png-568b39d73ca162df711f77257df805c0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ce034b87-fe7e-485b-a80d-ebfe29790d4c.png"
-dest_files=["res://.godot/imported/ce034b87-fe7e-485b-a80d-ebfe29790d4c.png-d646f8161d1996dde5b08b0ed1cd95c3.ctex"]
+source_file="res://Walk_Side.png"
+dest_files=["res://.godot/imported/Walk_Side.png-568b39d73ca162df711f77257df805c0.ctex"]
 
 [params]
 

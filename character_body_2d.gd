@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const SPEED = 300.0
+const SPEED = 50.0
 
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -30,3 +30,17 @@ func update_animation(direction: Vector2) -> void:
 	else:
 		animated_sprite_2d.flip_h = false
 		animated_sprite_2d.play("walk_down" if direction.y > 0 else "walk_up")
+
+
+# Called by the hand when it closes on the player.
+func get_grabbed() -> void:
+	set_physics_process(false)
+	$CollisionShape2D.set_deferred("disabled", true)
+	z_index = 9
+	animated_sprite_2d.flip_h = false
+	animated_sprite_2d.play("walk_down", 2.0)  # legs kicking
+
+
+# Called by the hand once the player is off the screen: start over.
+func taken_away() -> void:
+	get_tree().reload_current_scene()

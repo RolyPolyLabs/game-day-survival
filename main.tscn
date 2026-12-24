@@ -1,11 +1,15 @@
 [gd_scene format=3 uid="uid://ctuoqd6bku3r8"]
 
 [ext_resource type="Script" uid="uid://bpvncjqjrap6y" path="res://character_body_2d.gd" id="1_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://bsr8mxmv1efst" path="res://ccd68c99-40d7-4854-8c76-a7929289461e.png" id="1_ig7tw"]
-[ext_resource type="Texture2D" uid="uid://dwfnroikes2w0" path="res://56ef80af-4f9b-4a88-b2ec-466b701a5234.png" id="3_h2yge"]
-[ext_resource type="Texture2D" uid="uid://d22y1y12p81m3" path="res://36c5de93-30f1-4429-adcc-7d6e69996166.png" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://bsr8mxmv1efst" path="res://Walk_Side.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://dwfnroikes2w0" path="res://Walk_Front.png" id="3_h2yge"]
+[ext_resource type="Texture2D" uid="uid://d22y1y12p81m3" path="res://Walk_Back.png" id="4_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://cove0ps2fdre6" path="res://bowl_arena.png" id="5_arena"]
 [ext_resource type="AudioStream" uid="uid://ckon1quhjj8j4" path="res://fight_looped.wav" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://b74klccepwsok" path="res://bot.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://dmmgda16h8k3s" path="res://Hand.tscn" id="8_5vw27"]
+[ext_resource type="Script" uid="uid://djn7jnelboxkc" path="res://hand_spawner.gd" id="9_spawn"]
+[ext_resource type="PackedScene" uid="uid://cagcq30a5hkl4" path="res://countdown.tscn" id="10_count"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
 atlas = ExtResource("1_ig7tw")
@@ -194,12 +198,13 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_feet"]
-radius = 30.0
-height = 337.8379
+radius = 209.08496
+height = 428.7954
 
 [node name="Main" type="Node2D" unique_id=1894405020]
 
 [node name="Arena" type="StaticBody2D" parent="." unique_id=1956390496]
+z_index = -2
 position = Vector2(576, 324)
 
 [node name="Sprite2D" type="Sprite2D" parent="Arena" unique_id=28999278]
@@ -212,7 +217,7 @@ polygon = PackedVector2Array(328.5, -36, 328.1, -26.53, 326.91, -17.08, 324.93, 
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=2067708542]
 position = Vector2(476, 137)
-scale = Vector2(0.21619177, 0.21619177)
+scale = Vector2(0.18822497, 0.18822497)
 script = ExtResource("1_0xm2m")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=630703527]
@@ -221,10 +226,78 @@ animation = &"walk_up"
 autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=321422973]
-position = Vector2(0, 200)
+position = Vector2(-5.3496747e-13, 3.0517578e-05)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_feet")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1348052222]
 stream = ExtResource("6_7mycd")
 autoplay = true
+
+[node name="Bot5" parent="." unique_id=52620832 instance=ExtResource("7_272bh")]
+position = Vector2(513, 242)
+
+[node name="Bot6" parent="." unique_id=766405789 instance=ExtResource("7_272bh")]
+position = Vector2(741, 371)
+
+[node name="Bot7" parent="." unique_id=566073652 instance=ExtResource("7_272bh")]
+position = Vector2(813, 213)
+
+[node name="Bot8" parent="." unique_id=428775631 instance=ExtResource("7_272bh")]
+position = Vector2(684, 169)
+
+[node name="Bot11" parent="." unique_id=1876521929 instance=ExtResource("7_272bh")]
+position = Vector2(301, 241)
+
+[node name="Bot12" parent="." unique_id=870255926 instance=ExtResource("7_272bh")]
+position = Vector2(347, 356)
+
+[node name="Bot13" parent="." unique_id=2009937866 instance=ExtResource("7_272bh")]
+position = Vector2(499, 420)
+
+[node name="Bot15" parent="." unique_id=1161517735 instance=ExtResource("7_272bh")]
+position = Vector2(829, 327)
+
+[node name="Bot16" parent="." unique_id=262910539 instance=ExtResource("7_272bh")]
+position = Vector2(626, 363)
+
+[node name="Bot17" parent="." unique_id=732842891 instance=ExtResource("7_272bh")]
+position = Vector2(630, 259)
+
+[node name="Bot18" parent="." unique_id=637551834 instance=ExtResource("7_272bh")]
+position = Vector2(495, 334)
+
+[node name="Bot19" parent="." unique_id=482628347 instance=ExtResource("7_272bh")]
+position = Vector2(412, 274)
+
+[node name="Bot20" parent="." unique_id=1809516489 instance=ExtResource("7_272bh")]
+position = Vector2(601, 435)
+
+[node name="Bot21" parent="." unique_id=527497469 instance=ExtResource("7_272bh")]
+position = Vector2(693, 428)
+
+[node name="Bot22" parent="." unique_id=2029090494 instance=ExtResource("7_272bh")]
+position = Vector2(724, 266)
+
+[node name="Bot23" parent="." unique_id=939524839 instance=ExtResource("7_272bh")]
+position = Vector2(578, 154)
+
+[node name="Bot24" parent="." unique_id=1774016433 instance=ExtResource("7_272bh")]
+position = Vector2(377, 196)
+
+[node name="Bot25" parent="." unique_id=475449038 instance=ExtResource("7_272bh")]
+position = Vector2(417, 416)
+
+[node name="Node2D" parent="." unique_id=1469956815 instance=ExtResource("8_5vw27")]
+position = Vector2(780, 194)
+
+[node name="HandLeft" parent="." unique_id=937380619 instance=ExtResource("8_5vw27")]
+position = Vector2(372, 194)
+from_left = true
+start_delay = 2.75
+
+[node name="HandSpawner" type="Node" parent="." unique_id=2102823743]
+script = ExtResource("9_spawn")
+
+[node name="Countdown" parent="." unique_id=1691196583 instance=ExtResource("10_count")]
+z_index = 30

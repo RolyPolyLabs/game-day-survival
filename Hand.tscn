@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://dmmgda16h8k3s"]
+
+[ext_resource type="Script" uid="uid://bl20me4i2h2ok" path="res://hand.gd" id="1_d3vym"]
+[ext_resource type="Texture2D" uid="uid://bbbsao1w5kc3o" path="res://Hands.png" id="1_wk3ks"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3vym"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(0, 0, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_esir1"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(2048, 0, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g42vq"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(0, 896, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ax1xx"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(2048, 896, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s178i"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(0, 1792, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b8u1e"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(2048, 1792, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kirv7"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(0, 2688, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t3xc1"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(2048, 2688, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cq7n7"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(0, 3584, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ho601"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(2048, 3584, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pq1i0"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(0, 4480, 2048, 896)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gu5er"]
+atlas = ExtResource("1_wk3ks")
+region = Rect2(2048, 4480, 2048, 896)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g42vq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3vym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_esir1")
+}],
+"loop": false,
+"name": &"Hand_1",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g42vq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ax1xx")
+}],
+"loop": true,
+"name": &"Hand_2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s178i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b8u1e")
+}],
+"loop": true,
+"name": &"Hand_3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kirv7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t3xc1")
+}],
+"loop": true,
+"name": &"Hand_4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cq7n7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ho601")
+}],
+"loop": true,
+"name": &"Hand_5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pq1i0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gu5er")
+}],
+"loop": true,
+"name": &"Hand_6",
+"speed": 5.0
+}]
+
+[node name="Hand" type="Node2D" unique_id=1469956815]
+script = ExtResource("1_d3vym")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=826830089]
+position = Vector2(427, -100.5)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_g42vq")
+animation = &"Hand_6"
+frame = 1
+frame_progress = 0.785926
