@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://dmmgda16h8k3s" path="res://Hand.tscn" id="8_5vw27"]
 [ext_resource type="Script" uid="uid://djn7jnelboxkc" path="res://hand_spawner.gd" id="9_spawn"]
 [ext_resource type="PackedScene" uid="uid://cagcq30a5hkl4" path="res://countdown.tscn" id="10_count"]
+[ext_resource type="Script" uid="uid://d2qlguq56xdf" path="res://box_pour.gd" id="11_box"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
 atlas = ExtResource("1_ig7tw")
@@ -221,6 +222,7 @@ scale = Vector2(0.18822497, 0.18822497)
 script = ExtResource("1_0xm2m")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=630703527]
+modulate = Color(1, 0.80287135, 0.6587343, 1)
 sprite_frames = SubResource("SpriteFrames_4c57u")
 animation = &"walk_up"
 autoplay = "default"
@@ -301,3 +303,6 @@ script = ExtResource("9_spawn")
 
 [node name="Countdown" parent="." unique_id=1691196583 instance=ExtResource("10_count")]
 z_index = 30
+
+[node name="BoxPour" type="Node2D" parent="." unique_id=725715548]
+script = ExtResource("11_box")
