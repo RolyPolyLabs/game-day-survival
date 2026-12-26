@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://b151i140u8b15"]
+
+[ext_resource type="Texture2D" uid="uid://bsr8mxmv1efst" path="res://Art/Walk_Side.png" id="1_5p8wc"]
+[ext_resource type="FontFile" uid="uid://3qe5h2wxdojv" path="res://AnakOrang-pgzYd.otf" id="2_r6d6q"]
+[ext_resource type="PackedScene" uid="uid://1e3vf4u3brfm" path="res://addons/maaacks_input_remapping/examples/scenes/menus/options_menu/input/input_options_menu.tscn" id="3_6wm04"]
+[ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="4_theme"]
+[ext_resource type="Script" uid="uid://n8hexcmhhskg" path="res://scripts/settings.gd" id="5_set"]
+[ext_resource type="Texture2D" uid="uid://6avhbunmecnq" path="res://Art/settings_background.png" id="6_bg"]
+[ext_resource type="Texture2D" uid="uid://buwus6jgrlb22" path="res://Art/back_1.png" id="7_back"]
+[ext_resource type="Script" uid="uid://dixgk0hjebj7x" path="res://scripts/back_button.gd" id="8_back"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r6d6q"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wm04"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f4mfi"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_es4n0"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gis3k"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83j8s"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjs24"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_am25x"]
+atlas = ExtResource("1_5p8wc")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ppmf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r6d6q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wm04")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f4mfi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_es4n0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gis3k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_83j8s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjs24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_am25x")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="Settings" type="Control" unique_id=1391596309]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4_theme")
+script = ExtResource("5_set")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1459778556]
+layout_mode = 0
+offset_right = 2304.0
+offset_bottom = 1296.0
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("6_bg")
+
+[node name="Panel" type="Panel" parent="." unique_id=995069156]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 130.0
+offset_right = 776.0
+offset_bottom = 616.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=439677634]
+position = Vector2(964, 364)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_4ppmf")
+autoplay = "default"
+frame_progress = 0.94462377
+flip_h = true
+
+[node name="Label" type="Label" parent="." unique_id=2000965009]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 12.0
+offset_right = 776.0
+offset_bottom = 126.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = ExtResource("2_r6d6q")
+theme_override_font_sizes/font_size = 84
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Controls" parent="." unique_id=1009658943 instance=ExtResource("3_6wm04")]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 146.0
+offset_right = -380.0
+offset_bottom = -48.0
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=911970863]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 426.0
+offset_right = 1284.0
+offset_bottom = 746.0
+scale = Vector2(0.38, 0.38)
+pivot_offset = Vector2(320, 149)
+texture_normal = ExtResource("7_back")
+script = ExtResource("8_back")

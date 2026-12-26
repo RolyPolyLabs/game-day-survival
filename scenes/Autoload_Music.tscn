@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://biurdfy2kcnij"]
+
+[ext_resource type="AudioStream" uid="uid://dfrqprgbymmsh" path="res://Sounds And Music/A Journey Awaits.mp3" id="1_w44ne"]
+[ext_resource type="Script" uid="uid://oiqgu37f7uca" path="res://scenes/autoload_music.gd" id="2_dvxx1"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=1704575557]
+stream = ExtResource("1_w44ne")
+autoplay = true
+parameters/looping = true
+script = ExtResource("2_dvxx1")

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ckon1quhjj8j4"
+path="res://.godot/imported/fight_looped.wav-71bf8d02da45c4c0d52c273f4f3f56f4.sample"
+
+[deps]
+
+source_file="res://Sounds And Music/fight_looped.wav"
+dest_files=["res://.godot/imported/fight_looped.wav-71bf8d02da45c4c0d52c273f4f3f56f4.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
