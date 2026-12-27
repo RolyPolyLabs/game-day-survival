@@ -12,6 +12,9 @@
 [ext_resource type="Script" uid="uid://d2qlguq56xdf" path="res://scripts/box_pour.gd" id="11_1tp1w"]
 [ext_resource type="PackedScene" uid="uid://f7s2li3y7ww2" path="res://scenes/win_screen_VS.tscn" id="15_1rccx"]
 [ext_resource type="Script" uid="uid://b7g7p6bcta54u" path="res://scripts/win_screen_vs.gd" id="16_ej3qc"]
+[ext_resource type="Script" uid="uid://dgsfh2eayblew" path="res://scripts/shove_bar.gd" id="17_shove"]
+[ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="18_theme"]
+[ext_resource type="Script" uid="uid://8scusu07idq7" path="res://scripts/controls_label.gd" id="19_controls"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
 atlas = ExtResource("3_oyqoo")
@@ -203,6 +206,42 @@ animations = [{
 radius = 209.08496
 height = 428.7954
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar_empty"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar_p1"]
+bg_color = Color(0.3, 0.65, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar_p2"]
+bg_color = Color(1, 0.4, 0.6, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
 [node name="Main" type="Node2D" unique_id=1894405020]
 
 [node name="Arena" type="StaticBody2D" parent="." unique_id=1956390496]
@@ -251,6 +290,34 @@ position = Vector2(-5.3496747e-13, 3.0517578e-05)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_feet")
 
+[node name="ShoveBar1" type="ProgressBar" parent="." unique_id=1676556587 node_paths=PackedStringArray("player")]
+z_index = 10
+offset_left = 276.0
+offset_top = 228.0
+offset_right = 340.0
+offset_bottom = 242.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_bar_empty")
+theme_override_styles/fill = SubResource("StyleBoxFlat_bar_p1")
+max_value = 3.0
+show_percentage = false
+script = ExtResource("17_shove")
+player = NodePath("../CharacterBody2D")
+
+[node name="ShoveBar2" type="ProgressBar" parent="." unique_id=357408826 node_paths=PackedStringArray("player")]
+z_index = 10
+offset_left = 793.0
+offset_top = 246.0
+offset_right = 857.0
+offset_bottom = 260.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_bar_empty")
+theme_override_styles/fill = SubResource("StyleBoxFlat_bar_p2")
+max_value = 3.0
+show_percentage = false
+script = ExtResource("17_shove")
+player = NodePath("../CharacterBody2D2")
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1348052222]
 stream = ExtResource("6_yu2pp")
 autoplay = true
@@ -271,6 +338,50 @@ z_index = 30
 
 [node name="BoxPour" type="Node2D" parent="." unique_id=725715548]
 script = ExtResource("11_1tp1w")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=520107848]
+
+[node name="Controls1" type="Label" parent="CanvasLayer" unique_id=624578016]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -112.0
+offset_right = 316.0
+offset_bottom = -10.0
+grow_vertical = 0
+theme = ExtResource("18_theme")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 24
+text = "Player 1"
+vertical_alignment = 2
+script = ExtResource("19_controls")
+
+[node name="Controls2" type="Label" parent="CanvasLayer" unique_id=164570768]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -316.0
+offset_top = -112.0
+offset_right = -16.0
+offset_bottom = -10.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("18_theme")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 24
+text = "Player 2"
+horizontal_alignment = 2
+vertical_alignment = 2
+script = ExtResource("19_controls")
+controls = "2P"
+player_name = "Player 2"
 
 [node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("15_1rccx")]
 visible = false

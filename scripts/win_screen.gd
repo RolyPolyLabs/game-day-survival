@@ -49,4 +49,5 @@ func play_again() -> void:
 
 func go_to_menu() -> void:
 	get_tree().paused = false
+	AutoloadMusic.auto_music = true
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")

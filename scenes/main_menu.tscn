@@ -6,6 +6,10 @@
 [ext_resource type="Script" uid="uid://cgg1gkqmqixqy" path="res://scripts/menu_background.gd" id="4_bg"]
 [ext_resource type="Texture2D" uid="uid://cjiwom71tgh3i" path="res://Art/options_1.png" id="5_opt"]
 [ext_resource type="Script" uid="uid://b2gpa5thiaudh" path="res://scripts/settings_button.gd" id="6_opt"]
+[ext_resource type="Texture2D" uid="uid://r44yx06m5acp" path="res://Art/vs_1.png" id="7_vs"]
+[ext_resource type="Script" uid="uid://um08mj8l7pin" path="res://scripts/vs_button.gd" id="8_vs"]
+[ext_resource type="Texture2D" path="res://Art/shove_vs_1.png" id="9_svs"]
+[ext_resource type="Script" path="res://scripts/shove_vs_button.gd" id="10_svs"]
 
 [node name="Main Menu" type="Control" unique_id=525991908]
 layout_mode = 3
@@ -25,9 +29,9 @@ script = ExtResource("4_bg")
 
 [node name="PlayButton" type="TextureButton" parent="." unique_id=2039989487]
 layout_mode = 0
-offset_left = -53.5
+offset_left = -149.0
 offset_top = 415.0
-offset_right = 586.5
+offset_right = 491.0
 offset_bottom = 735.0
 scale = Vector2(0.37705195, 0.37705195)
 pivot_offset = Vector2(320, 149)
@@ -36,11 +40,33 @@ script = ExtResource("3_play")
 
 [node name="SettingsButton" type="TextureButton" parent="." unique_id=1453776180]
 layout_mode = 0
-offset_left = 546.49994
+offset_left = 661.0
 offset_top = 415.00003
-offset_right = 1186.5
+offset_right = 1301.0
 offset_bottom = 735.0
 scale = Vector2(0.37705195, 0.37705195)
 pivot_offset = Vector2(320, 149)
 texture_normal = ExtResource("5_opt")
 script = ExtResource("6_opt")
+
+[node name="VSButton" type="TextureButton" parent="." unique_id=505008918]
+layout_mode = 0
+offset_left = 121.0
+offset_top = 415.0
+offset_right = 761.0
+offset_bottom = 735.0
+scale = Vector2(0.37705195, 0.37705195)
+pivot_offset = Vector2(320, 149)
+texture_normal = ExtResource("7_vs")
+script = ExtResource("8_vs")
+
+[node name="ShoveVSButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 415.0
+offset_right = 1031.0
+offset_bottom = 735.0
+scale = Vector2(0.37705195, 0.37705195)
+pivot_offset = Vector2(320, 149)
+texture_normal = ExtResource("9_svs")
+script = ExtResource("10_svs")

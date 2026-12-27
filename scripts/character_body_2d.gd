@@ -7,6 +7,7 @@ var shove_wait := 0.0
 
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @export var controls := ""
+@export var can_shove := false  # on in ShoveVS, off everywhere else
 
 var speed := SPEED
 
@@ -28,10 +29,10 @@ func _physics_process(delta: float) -> void:
 	update_animation(direction)
 	move_and_slide()
 	shove_wait -= delta
-	if not is_in_group("player") and shove_wait <= 0 and Input.is_action_just_pressed(controls + "Shove"):
+	if can_shove and shove_wait <= 0 and Input.is_action_just_pressed(controls + "Shove"):
 		super_shove()
 	# Shove anyone you walk into.
-	if direction != Vector2.ZERO:
+	if can_shove and direction != Vector2.ZERO:
 		for i in get_slide_collision_count():
 			var other := get_slide_collision(i).get_collider()
 			if other.has_method("get_pushed"):
