@@ -1,0 +1,499 @@
+[gd_scene format=3 uid="uid://cmramxuvjmsrl"]
+
+[ext_resource type="Script" uid="uid://bnnywk24ay3w2" path="res://scripts/win_screen.gd" id="1_erk2x"]
+[ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="1_wv5lq"]
+[ext_resource type="Texture2D" uid="uid://b78l8p0mqpbum" path="res://Art/win_bowl.png" id="3_bowl"]
+[ext_resource type="Texture2D" uid="uid://i6xh10fjp7ao" path="res://Art/win_table.png" id="4_table"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win00"]
+atlas = ExtResource("3_bowl")
+region = Rect2(3469, 1014, 444, 293)
+margin = Rect2(354, 270, 708, 355)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win01"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 2, 798, 563)
+margin = Rect2(354, 0, 354, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win02"]
+atlas = ExtResource("3_bowl")
+region = Rect2(804, 2, 798, 563)
+margin = Rect2(354, 0, 354, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win03"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1606, 2, 798, 563)
+margin = Rect2(354, 0, 354, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win04"]
+atlas = ExtResource("3_bowl")
+region = Rect2(3172, 2, 798, 495)
+margin = Rect2(354, 68, 354, 153)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win05"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 1014, 798, 377)
+margin = Rect2(354, 186, 354, 271)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win06"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2358, 569, 838, 397)
+margin = Rect2(314, 167, 314, 251)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win07"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1614, 569, 740, 407)
+margin = Rect2(412, 147, 412, 241)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win08"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 569, 711, 441)
+margin = Rect2(441, 132, 441, 207)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win09"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2408, 2, 760, 503)
+margin = Rect2(392, 0, 392, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win10"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1799, 1014, 432, 298)
+margin = Rect2(327, 146, 720, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win11"]
+atlas = ExtResource("3_bowl")
+region = Rect2(971, 569, 317, 420)
+margin = Rect2(389, 88, 835, 228)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win12"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1292, 569, 318, 420)
+margin = Rect2(385, 35, 834, 228)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win13"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2235, 1014, 431, 297)
+margin = Rect2(317, 122, 721, 351)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win14"]
+atlas = ExtResource("3_bowl")
+region = Rect2(804, 1014, 407, 350)
+margin = Rect2(375, 107, 745, 298)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win15"]
+atlas = ExtResource("3_bowl")
+region = Rect2(717, 569, 250, 440)
+margin = Rect2(419, 105, 902, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win16"]
+atlas = ExtResource("3_bowl")
+region = Rect2(3200, 569, 371, 391)
+margin = Rect2(383, 187, 781, 257)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win17"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2107, 3229, 524, 211)
+margin = Rect2(278, 360, 628, 437)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win18"]
+atlas = ExtResource("3_bowl")
+region = Rect2(479, 1395, 418, 272)
+margin = Rect2(331, 302, 734, 376)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win19"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1353, 1395, 444, 256)
+margin = Rect2(318, 317, 708, 392)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win20"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1801, 1395, 444, 256)
+margin = Rect2(313, 317, 708, 392)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win21"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2249, 1395, 444, 256)
+margin = Rect2(323, 317, 708, 392)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win22"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2697, 1395, 444, 256)
+margin = Rect2(313, 317, 708, 392)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win23"]
+atlas = ExtResource("3_bowl")
+region = Rect2(3145, 1395, 444, 256)
+margin = Rect2(323, 317, 708, 392)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win24"]
+atlas = ExtResource("3_bowl")
+region = Rect2(3593, 1395, 444, 256)
+margin = Rect2(318, 317, 708, 392)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win25"]
+atlas = ExtResource("3_bowl")
+region = Rect2(901, 1395, 448, 262)
+margin = Rect2(316, 302, 704, 386)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win26"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 1395, 473, 284)
+margin = Rect2(303, 280, 679, 364)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win27"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1215, 1014, 580, 315)
+margin = Rect2(250, 249, 572, 333)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win28"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2670, 1014, 795, 297)
+margin = Rect2(143, 267, 357, 351)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win29"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1090, 1683, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win30"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1075, 3229, 1028, 250)
+margin = Rect2(29, 314, 124, 398)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win31"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 1683, 1084, 255)
+margin = Rect2(2, 309, 68, 393)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win32"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2163, 1683, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win33"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 1942, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win34"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1075, 1942, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win35"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2148, 1942, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win36"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 2200, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win37"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1075, 2200, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win38"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2148, 2200, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win39"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 2458, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win40"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1075, 2458, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win41"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2148, 2458, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win42"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 2716, 1069, 254)
+margin = Rect2(9, 310, 83, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win43"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1075, 2716, 1109, 254)
+margin = Rect2(9, 310, 43, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win44"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2188, 2716, 1143, 254)
+margin = Rect2(9, 310, 9, 394)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win45"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 2974, 1143, 251)
+margin = Rect2(9, 310, 9, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win46"]
+atlas = ExtResource("3_bowl")
+region = Rect2(1149, 2974, 1143, 251)
+margin = Rect2(9, 310, 9, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win47"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2296, 2974, 1143, 251)
+margin = Rect2(9, 310, 9, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_win48"]
+atlas = ExtResource("3_bowl")
+region = Rect2(2, 3229, 1069, 251)
+margin = Rect2(9, 310, 83, 397)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_win"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win00")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win00")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win00")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win00")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win01")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win02")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win03")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win04")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win06")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win08")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win09")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win10")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win13")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win16")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win17")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win18")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win19")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win19")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win21")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win23")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win25")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win26")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win27")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win28")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win29")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win30")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win29")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win29")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win29")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win29")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win29")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win35")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win36")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win37")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win39")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win40")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win42")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win44")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win45")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win46")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win47")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_win48")
+}],
+"loop": false,
+"name": &"win",
+"speed": 12.0
+}]
+
+[node name="WinScreen" type="CanvasLayer" unique_id=2124988628]
+script = ExtResource("1_erk2x")
+
+[node name="Box" type="Control" parent="." unique_id=770461633]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_wv5lq")
+
+[node name="ColorRect" type="ColorRect" parent="Box" unique_id=1628264011]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.56, 0.78, 0.85, 1)
+
+[node name="Table" type="Sprite2D" parent="Box" unique_id=536469618]
+position = Vector2(576, 560)
+texture = ExtResource("4_table")
+
+[node name="BowlAnimation" type="AnimatedSprite2D" parent="Box" unique_id=1665246334]
+position = Vector2(576, 324)
+sprite_frames = SubResource("SpriteFrames_win")
+animation = &"win"
+
+[node name="Label" type="Label" parent="Box" unique_id=931214523]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -212.0
+offset_top = -38.5
+offset_right = 212.0
+offset_bottom = 38.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "You Survived!"
+
+[node name="AgainButton" type="Button" parent="Box" unique_id=159517196]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 416.0
+offset_right = 655.0
+offset_bottom = 462.0
+text = "Play Again?"
+
+[node name="MenuButton" type="Button" parent="Box" unique_id=1818563459]
+layout_mode = 0
+offset_left = 464.0
+offset_top = 472.0
+offset_right = 671.0
+offset_bottom = 518.0
+text = "Back to Menu"

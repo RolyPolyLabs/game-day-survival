@@ -11,6 +11,11 @@
 [ext_resource type="Script" uid="uid://djn7jnelboxkc" path="res://scripts/hand_spawner.gd" id="9_spawn"]
 [ext_resource type="PackedScene" uid="uid://cagcq30a5hkl4" path="res://scenes/countdown.tscn" id="10_count"]
 [ext_resource type="Script" uid="uid://d2qlguq56xdf" path="res://scripts/box_pour.gd" id="11_box"]
+[ext_resource type="PackedScene" uid="uid://cmramxuvjmsrl" path="res://scenes/win_screen.tscn" id="12_eb6dy"]
+[ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="13_trceg"]
+[ext_resource type="Texture2D" uid="uid://jk7p0ovphkr1" path="res://Art/Bot_Sheet.png" id="14_a8y0u"]
+[ext_resource type="Script" uid="uid://c6frwcaj8idt5" path="res://scripts/counter.gd" id="14_jkv2x"]
+[ext_resource type="Script" uid="uid://d4e2otggqucjd" path="res://scripts/labelCrackers.gd" id="15_jbj1t"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
 atlas = ExtResource("1_ig7tw")
@@ -202,6 +207,10 @@ animations = [{
 radius = 209.08496
 height = 428.7954
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_jkv2x"]
+atlas = ExtResource("14_a8y0u")
+region = Rect2(25.979797, 555.8046, 473.61755, 450.79266)
+
 [node name="Main" type="Node2D" unique_id=1894405020]
 
 [node name="Arena" type="StaticBody2D" parent="." unique_id=1956390496]
@@ -216,10 +225,11 @@ texture = ExtResource("5_arena")
 build_mode = 1
 polygon = PackedVector2Array(328.5, -36, 328.1, -26.53, 326.91, -17.08, 324.93, -7.68, 322.16, 1.65, 318.61, 10.9, 314.29, 20.02, 309.21, 29.02, 303.38, 37.86, 296.82, 46.52, 289.53, 54.98, 281.55, 63.22, 272.88, 71.23, 263.56, 78.97, 253.59, 86.44, 243.01, 93.61, 231.85, 100.47, 220.11, 107, 207.85, 113.19, 195.08, 119.02, 181.84, 124.47, 168.15, 129.54, 154.06, 134.21, 139.59, 138.47, 124.79, 142.31, 109.67, 145.72, 94.29, 148.69, 78.68, 151.22, 62.88, 153.29, 46.92, 154.91, 30.85, 156.07, 14.69, 156.77, -1.5, 157, -17.69, 156.77, -33.85, 156.07, -49.92, 154.91, -65.88, 153.29, -81.68, 151.22, -97.29, 148.69, -112.67, 145.72, -127.79, 142.31, -142.59, 138.47, -157.06, 134.21, -171.15, 129.54, -184.84, 124.47, -198.08, 119.02, -210.85, 113.19, -223.11, 107, -234.85, 100.47, -246.01, 93.61, -256.59, 86.44, -266.56, 78.97, -275.88, 71.23, -284.55, 63.22, -292.53, 54.98, -299.82, 46.52, -306.38, 37.86, -312.21, 29.02, -317.29, 20.02, -321.61, 10.9, -325.16, 1.65, -327.93, -7.68, -329.91, -17.08, -331.1, -26.53, -331.5, -36, -331.1, -45.47, -329.91, -54.92, -327.93, -64.32, -325.16, -73.65, -321.61, -82.9, -317.29, -92.02, -312.21, -101.02, -306.38, -109.86, -299.82, -118.52, -292.53, -126.98, -284.55, -135.22, -275.88, -143.23, -266.56, -150.97, -256.59, -158.44, -246.01, -165.61, -234.85, -172.47, -223.11, -179, -210.85, -185.19, -198.08, -191.02, -184.84, -196.47, -171.15, -201.54, -157.06, -206.21, -142.59, -210.47, -127.79, -214.31, -112.67, -217.72, -97.29, -220.69, -81.68, -223.22, -65.88, -225.29, -49.92, -226.91, -33.85, -228.07, -17.69, -228.77, -1.5, -229, 14.69, -228.77, 30.85, -228.07, 46.92, -226.91, 62.88, -225.29, 78.68, -223.22, 94.29, -220.69, 109.67, -217.72, 124.79, -214.31, 139.59, -210.47, 154.06, -206.21, 168.15, -201.54, 181.84, -196.47, 195.08, -191.02, 207.85, -185.19, 220.11, -179, 231.85, -172.47, 243.01, -165.61, 253.59, -158.44, 263.56, -150.97, 272.88, -143.23, 281.55, -135.22, 289.53, -126.98, 296.82, -118.52, 303.38, -109.86, 309.21, -101.02, 314.29, -92.02, 318.61, -82.9, 322.16, -73.65, 324.93, -64.32, 326.91, -54.92, 328.1, -45.47)
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=2067708542]
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=2067708542 groups=["player"]]
 position = Vector2(476, 137)
 scale = Vector2(0.18822497, 0.18822497)
 script = ExtResource("1_0xm2m")
+controls = "1P"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=630703527]
 modulate = Color(1, 0.80287135, 0.6587343, 1)
@@ -236,58 +246,58 @@ shape = SubResource("CapsuleShape2D_feet")
 stream = ExtResource("6_7mycd")
 autoplay = true
 
-[node name="Bot5" parent="." unique_id=52620832 instance=ExtResource("7_272bh")]
+[node name="Bot5" parent="." unique_id=52620832 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(513, 242)
 
-[node name="Bot6" parent="." unique_id=766405789 instance=ExtResource("7_272bh")]
+[node name="Bot6" parent="." unique_id=766405789 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(741, 371)
 
-[node name="Bot7" parent="." unique_id=566073652 instance=ExtResource("7_272bh")]
+[node name="Bot7" parent="." unique_id=566073652 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(813, 213)
 
-[node name="Bot8" parent="." unique_id=428775631 instance=ExtResource("7_272bh")]
+[node name="Bot8" parent="." unique_id=428775631 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(684, 169)
 
-[node name="Bot11" parent="." unique_id=1876521929 instance=ExtResource("7_272bh")]
+[node name="Bot11" parent="." unique_id=1876521929 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(301, 241)
 
-[node name="Bot12" parent="." unique_id=870255926 instance=ExtResource("7_272bh")]
+[node name="Bot12" parent="." unique_id=870255926 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(347, 356)
 
-[node name="Bot13" parent="." unique_id=2009937866 instance=ExtResource("7_272bh")]
+[node name="Bot13" parent="." unique_id=2009937866 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(499, 420)
 
-[node name="Bot15" parent="." unique_id=1161517735 instance=ExtResource("7_272bh")]
+[node name="Bot15" parent="." unique_id=1161517735 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(829, 327)
 
-[node name="Bot16" parent="." unique_id=262910539 instance=ExtResource("7_272bh")]
+[node name="Bot16" parent="." unique_id=262910539 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(626, 363)
 
-[node name="Bot17" parent="." unique_id=732842891 instance=ExtResource("7_272bh")]
+[node name="Bot17" parent="." unique_id=732842891 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(630, 259)
 
-[node name="Bot18" parent="." unique_id=637551834 instance=ExtResource("7_272bh")]
+[node name="Bot18" parent="." unique_id=637551834 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(495, 334)
 
-[node name="Bot19" parent="." unique_id=482628347 instance=ExtResource("7_272bh")]
+[node name="Bot19" parent="." unique_id=482628347 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(412, 274)
 
-[node name="Bot20" parent="." unique_id=1809516489 instance=ExtResource("7_272bh")]
+[node name="Bot20" parent="." unique_id=1809516489 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(601, 435)
 
-[node name="Bot21" parent="." unique_id=527497469 instance=ExtResource("7_272bh")]
+[node name="Bot21" parent="." unique_id=527497469 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(693, 428)
 
-[node name="Bot22" parent="." unique_id=2029090494 instance=ExtResource("7_272bh")]
+[node name="Bot22" parent="." unique_id=2029090494 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(724, 266)
 
-[node name="Bot23" parent="." unique_id=939524839 instance=ExtResource("7_272bh")]
+[node name="Bot23" parent="." unique_id=939524839 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(578, 154)
 
-[node name="Bot24" parent="." unique_id=1774016433 instance=ExtResource("7_272bh")]
+[node name="Bot24" parent="." unique_id=1774016433 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(377, 196)
 
-[node name="Bot25" parent="." unique_id=475449038 instance=ExtResource("7_272bh")]
+[node name="Bot25" parent="." unique_id=475449038 groups=["bots"] instance=ExtResource("7_272bh")]
 position = Vector2(417, 416)
 
 [node name="Node2D" parent="." unique_id=1469956815 instance=ExtResource("8_5vw27")]
@@ -306,3 +316,36 @@ z_index = 30
 
 [node name="BoxPour" type="Node2D" parent="." unique_id=725715548]
 script = ExtResource("11_box")
+
+[node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("12_eb6dy")]
+visible = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1871758433]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1853843789]
+offset_left = 936.0
+offset_top = 584.0
+offset_right = 963.0
+offset_bottom = 614.0
+theme = ExtResource("13_trceg")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "18"
+script = ExtResource("14_jkv2x")
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=944982305]
+offset_left = 968.0
+offset_top = 584.0
+offset_right = 1129.0
+offset_bottom = 614.0
+theme = ExtResource("13_trceg")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Crackers Left"
+script = ExtResource("15_jbj1t")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1379701677]
+offset_left = 881.99994
+offset_top = 575.0
+offset_right = 1355.0
+offset_bottom = 1025.0
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_jkv2x")
