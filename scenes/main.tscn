@@ -14,11 +14,9 @@
 [ext_resource type="Script" uid="uid://d2qlguq56xdf" path="res://scripts/box_pour.gd" id="11_box"]
 [ext_resource type="AudioStream" uid="uid://bnsiqqf3q68ye" path="res://Sounds And Music/Grab.wav" id="12_dp3eg"]
 [ext_resource type="PackedScene" uid="uid://cmramxuvjmsrl" path="res://scenes/win_screen.tscn" id="12_eb6dy"]
-[ext_resource type="AudioStream" uid="uid://gqy5j5txnog1" path="res://Sounds And Music/Scream 1.wav" id="13_gqmmt"]
 [ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="13_trceg"]
 [ext_resource type="Texture2D" uid="uid://jk7p0ovphkr1" path="res://Art/Bot_Sheet.png" id="14_a8y0u"]
 [ext_resource type="Script" uid="uid://c6frwcaj8idt5" path="res://scripts/counter.gd" id="14_jkv2x"]
-[ext_resource type="AudioStream" uid="uid://dfj7gw4dax1s6" path="res://Sounds And Music/Scream 2.wav" id="14_yc10j"]
 [ext_resource type="Script" uid="uid://d4e2otggqucjd" path="res://scripts/labelCrackers.gd" id="15_jbj1t"]
 [ext_resource type="AudioStream" uid="uid://5eb086l4cbdl" path="res://Sounds And Music/Crunch.wav" id="15_yc10j"]
 [ext_resource type="PackedScene" uid="uid://wvpqp7uv4emc" path="res://scenes/lose_screen.tscn" id="16_lose"]
@@ -334,15 +332,8 @@ script = ExtResource("11_box")
 [node name="Grab" type="AudioStreamPlayer" parent="." unique_id=1344740151]
 stream = ExtResource("12_dp3eg")
 
-[node name="Scream1" type="AudioStreamPlayer" parent="." unique_id=1381830100]
-stream = ExtResource("13_gqmmt")
-max_polyphony = 4
-
-[node name="Scream2" type="AudioStreamPlayer" parent="." unique_id=1061826016]
-stream = ExtResource("14_yc10j")
-max_polyphony = 4
-
 [node name="Crunch" type="AudioStreamPlayer" parent="." unique_id=1253367326]
+process_mode = 3
 stream = ExtResource("15_yc10j")
 
 [node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("12_eb6dy")]

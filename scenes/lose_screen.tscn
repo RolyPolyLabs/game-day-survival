@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://pfccssuvg7tv" path="res://scripts/lose_screen.gd" id="1_73mov"]
 [ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="2_v2sw8"]
 [ext_resource type="Texture2D" uid="uid://i6xh10fjp7ao" path="res://Art/win_table.png" id="3_0wxbn"]
+[ext_resource type="Script" uid="uid://duok0f512l8of" path="res://scripts/streak_label.gd" id="4_lytqm"]
 
 [node name="LoseScreen" type="CanvasLayer" unique_id=2124988628 groups=["lose_screen"]]
 layer = 2
@@ -37,10 +38,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -212.0
-offset_top = -38.5
-offset_right = 212.0
-offset_bottom = 38.5
+offset_left = -233.0
+offset_top = -94.5
+offset_right = 233.0
+offset_bottom = -17.5
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.77558625, 0, 0.15823019, 1)
@@ -50,13 +51,25 @@ text = "You Got Eaten"
 [node name="PlaceLabel" type="Label" parent="Box" unique_id=1181776193]
 layout_mode = 0
 offset_left = 364.0
-offset_top = 362.0
+offset_top = 306.0
 offset_right = 788.0
-offset_bottom = 404.0
+offset_bottom = 348.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 32
 text = "You came in 5th"
 horizontal_alignment = 1
+
+[node name="Streak Label" type="Label" parent="Box" unique_id=1567435816]
+layout_mode = 0
+offset_left = 276.0
+offset_top = 354.0
+offset_right = 852.0
+offset_bottom = 396.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+text = "You lost your 3 Win streak! Best: 5"
+horizontal_alignment = 1
+script = ExtResource("4_lytqm")
 
 [node name="AgainButton" type="Button" parent="Box" unique_id=159517196]
 layout_mode = 0

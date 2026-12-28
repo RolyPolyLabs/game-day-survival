@@ -16,5 +16,5 @@ func _process(_delta: float) -> void:
 
 
 func change_hat() -> void:
-	# posmod() wraps around, so going past the end starts over.
-	Hats.current = posmod(Hats.current + direction, Hats.list.size())
+	Hats.current = posmod(Hats.current + direction, Hats.unlocked + 1)
+	Hats.save_hats()

@@ -26,10 +26,15 @@ func _process(_delta: float) -> void:
 
 func win() -> void:
 	won = true
+	Streak.add_win()
+	$Box/StreakLabel.text = "Win streak: " + str(Streak.current) + "   Best: " + str(Streak.best)
+	if Hats.unlock_next():
+		$Box/Label.text = "You Survived!\nNew Hat!"
 	get_tree().paused = true
 
 	# Hide the text and buttons until the bowl animation is done.
 	$Box/Label.hide()
+	$Box/StreakLabel.hide()
 	$Box/AgainButton.hide()
 	$Box/MenuButton.hide()
 	show()
@@ -38,6 +43,7 @@ func win() -> void:
 	await $Box/BowlAnimation.animation_finished
 
 	$Box/Label.show()
+	$Box/StreakLabel.show()
 	$Box/AgainButton.show()
 	$Box/MenuButton.show()
 

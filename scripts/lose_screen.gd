@@ -24,9 +24,10 @@ func lose() -> void:
 	elif place == 3:
 		ending = "rd"
 	$Box/PlaceLabel.text = "You came in " + str(place) + ending
-
+	$"../Crunch".play()
 	get_tree().paused = true
 	show()
+	Streak.reset()
 
 
 func play_again() -> void:

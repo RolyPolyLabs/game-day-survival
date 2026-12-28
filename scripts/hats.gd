@@ -9,8 +9,31 @@ var list: Array[Texture2D] = [
 	preload("res://Art/hat_5.png"),
 	preload("res://Art/hat_6.png"),
 ]
+const SAVE_PATH := "user://hats.cfg"
+
 var current := 0
+var unlocked := 0  # how many hats you've won
 
 
-func next() -> void:
-	current = (current + 1) % list.size()
+func _ready() -> void:
+	var file := ConfigFile.new()
+	if file.load(SAVE_PATH) == OK:
+		unlocked = file.get_value("hats", "unlocked", 0)
+		current = file.get_value("hats", "current", 0)
+
+
+func save_hats() -> void:
+	var file := ConfigFile.new()
+	file.set_value("hats", "unlocked", unlocked)
+	file.set_value("hats", "current", current)
+	file.save(SAVE_PATH)
+
+
+# Unlocks the next hat and puts it on. Returns false if you have them all.
+func unlock_next() -> bool:
+	if unlocked >= list.size() - 1:
+		return false
+	unlocked += 1
+	current = unlocked
+	save_hats()
+	return true

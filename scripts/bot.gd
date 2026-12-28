@@ -41,12 +41,6 @@ func get_grabbed() -> void:
 	z_index = 9
 	sprite.flip_h = false
 	sprite.play("picked_up")
-	var Scream = randi_range(1,2)
-	if Scream == 1:
-		$"../Scream1".pitch_scale = randf_range(0.8, 1.3)
-		$"../Scream1".play()
-	else:
-		$"../Scream2".play()
 
 # Called by the hand once he's off the screen.
 func taken_away() -> void:
