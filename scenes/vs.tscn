@@ -325,10 +325,6 @@ controls = "2P"
 player_name = "Player 2"
 show_shove = false
 
-[node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("15_1rccx")]
-visible = false
-script = ExtResource("16_ej3qc")
-
 [node name="TouchControls" type="CanvasLayer" parent="." unique_id=1346167910]
 
 [node name="ArrowUp" type="TouchScreenButton" parent="TouchControls" unique_id=1306373561]
@@ -394,6 +390,10 @@ texture_normal = ExtResource("18_quuwd")
 passby_press = true
 action = "2PMove_Down"
 visibility_mode = 1
+
+[node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("15_1rccx")]
+visible = false
+script = ExtResource("16_ej3qc")
 
 [node name="Grab" type="AudioStreamPlayer" parent="." unique_id=1546971366]
 stream = ExtResource("19_ot620")

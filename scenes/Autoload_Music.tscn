@@ -5,6 +5,5 @@
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=1704575557]
 stream = ExtResource("1_w44ne")
-autoplay = true
 parameters/looping = true
 script = ExtResource("2_dvxx1")

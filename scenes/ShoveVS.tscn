@@ -391,10 +391,6 @@ script = ExtResource("19_controls")
 controls = "2P"
 player_name = "Player 2"
 
-[node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("15_1rccx")]
-visible = false
-script = ExtResource("16_ej3qc")
-
 [node name="TouchControls" type="CanvasLayer" parent="." unique_id=826664633]
 
 [node name="ArrowUp" type="TouchScreenButton" parent="TouchControls" unique_id=226115684]
@@ -474,6 +470,10 @@ scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("21_shove")
 action = "2PShove"
 visibility_mode = 1
+
+[node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("15_1rccx")]
+visible = false
+script = ExtResource("16_ej3qc")
 
 [node name="Grab" type="AudioStreamPlayer" parent="." unique_id=59376595]
 stream = ExtResource("20_yl4kr")

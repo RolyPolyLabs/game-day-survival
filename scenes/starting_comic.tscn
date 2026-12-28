@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bl7qxvvj12y7x" path="res://Art/comic_2.png" id="2_6wpck"]
 [ext_resource type="Texture2D" uid="uid://csywd7um1r7jq" path="res://Art/comic_3.png" id="3_s2bio"]
 [ext_resource type="Texture2D" uid="uid://dehrwmk43fxny" path="res://Art/comic_4.png" id="4_kusic"]
+[ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="5_theme"]
 
 [node name="Control" type="Control" unique_id=221291297]
 layout_mode = 3
@@ -71,3 +72,20 @@ grow_vertical = 2
 texture = ExtResource("4_kusic")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="SkipButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -136.0
+offset_top = -66.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 0
+grow_vertical = 0
+focus_mode = 0
+theme = ExtResource("5_theme")
+text = "Skip"

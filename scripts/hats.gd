@@ -8,6 +8,11 @@ var list: Array[Texture2D] = [
 	preload("res://Art/hat_4.png"),
 	preload("res://Art/hat_5.png"),
 	preload("res://Art/hat_6.png"),
+	preload("res://Art/hat_7.png"),
+	preload("res://Art/hat_8.png"),
+	preload("res://Art/hat_9.png"),
+	preload("res://Art/hat_10.png"),
+	preload("res://Art/hat_11.png"),
 ]
 const SAVE_PATH := "user://hats.cfg"
 

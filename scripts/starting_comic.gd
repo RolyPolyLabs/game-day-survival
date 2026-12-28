@@ -11,6 +11,7 @@ var fading := true  # ignore clicks while fading
 
 
 func _ready() -> void:
+	$SkipButton.pressed.connect(skip)
 	for pane in panes:
 		pane.hide()
 	show_pane()
@@ -47,3 +48,8 @@ func fade_to(amount: float) -> void:
 	var tween := create_tween()
 	tween.tween_property(panes[current], "modulate:a", amount, FADE_TIME)
 	await tween.finished
+
+
+# Goes straight to the menu.
+func skip() -> void:
+	get_tree().change_scene_to_file(next_scene)

@@ -12,6 +12,7 @@ func _ready() -> void:
 	scale *= 1.0 + MOVE_AMOUNT * 2.0 / old_size.y
 	middle = position - (size * scale - old_size) / 2.0
 	position = middle
+	AutoloadMusic.auto_music = true
 
 
 func _process(delta: float) -> void:
