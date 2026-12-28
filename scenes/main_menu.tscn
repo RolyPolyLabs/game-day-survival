@@ -8,8 +8,10 @@
 [ext_resource type="Script" uid="uid://b2gpa5thiaudh" path="res://scripts/settings_button.gd" id="6_opt"]
 [ext_resource type="Texture2D" uid="uid://r44yx06m5acp" path="res://Art/vs_1.png" id="7_vs"]
 [ext_resource type="Script" uid="uid://um08mj8l7pin" path="res://scripts/vs_button.gd" id="8_vs"]
-[ext_resource type="Texture2D" path="res://Art/shove_vs_1.png" id="9_svs"]
-[ext_resource type="Script" path="res://scripts/shove_vs_button.gd" id="10_svs"]
+[ext_resource type="Texture2D" uid="uid://ck5c7cdg5fck3" path="res://Art/shove_vs_1.png" id="9_svs"]
+[ext_resource type="Script" uid="uid://bow6ft74o18ol" path="res://scripts/shove_vs_button.gd" id="10_svs"]
+[ext_resource type="Texture2D" uid="uid://ddbxbm7i0kle6" path="res://Art/credits_1.png" id="11_cred"]
+[ext_resource type="Script" uid="uid://blbxvde61fdu4" path="res://scripts/credits_button.gd" id="12_cred"]
 
 [node name="Main Menu" type="Control" unique_id=525991908]
 layout_mode = 3
@@ -60,7 +62,7 @@ pivot_offset = Vector2(320, 149)
 texture_normal = ExtResource("7_vs")
 script = ExtResource("8_vs")
 
-[node name="ShoveVSButton" type="TextureButton" parent="."]
+[node name="ShoveVSButton" type="TextureButton" parent="." unique_id=1909308893]
 layout_mode = 0
 offset_left = 391.0
 offset_top = 415.0
@@ -70,3 +72,14 @@ scale = Vector2(0.37705195, 0.37705195)
 pivot_offset = Vector2(320, 149)
 texture_normal = ExtResource("9_svs")
 script = ExtResource("10_svs")
+
+[node name="CreditsButton" type="TextureButton" parent="." unique_id=977947172]
+layout_mode = 0
+offset_left = 735.0
+offset_top = -97.0
+offset_right = 1375.0
+offset_bottom = 223.0
+scale = Vector2(0.27, 0.27)
+pivot_offset = Vector2(320, 149)
+texture_normal = ExtResource("11_cred")
+script = ExtResource("12_cred")

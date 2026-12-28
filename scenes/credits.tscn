@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://confiv5o4tl32"]
+
+[ext_resource type="Texture2D" uid="uid://6avhbunmecnq" path="res://Art/settings_background.png" id="1_0ctdu"]
+[ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="1_2fbfq"]
+[ext_resource type="Texture2D" uid="uid://buwus6jgrlb22" path="res://Art/back_1.png" id="1_back"]
+[ext_resource type="Script" uid="uid://dixgk0hjebj7x" path="res://scripts/back_button.gd" id="2_back"]
+
+[node name="Credits" type="Control" unique_id=333366150]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_2fbfq")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1816574306]
+layout_mode = 0
+offset_right = 2304.0
+offset_bottom = 1296.0
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("1_0ctdu")
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=1675714736]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 426.0
+offset_right = 1284.0
+offset_bottom = 746.0
+scale = Vector2(0.38, 0.38)
+pivot_offset = Vector2(320, 149)
+texture_normal = ExtResource("1_back")
+script = ExtResource("2_back")
+
+[node name="Label" type="Label" parent="." unique_id=952364276]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Credits:"
+
+[node name="Label2" type="Label" parent="." unique_id=1780118520]
+layout_mode = 0
+offset_top = 72.0
+offset_right = 846.0
+offset_bottom = 629.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "Made by Roly Poly
+Sounds - Me
+Font -  Anak Orang by Khurasan
+Godot Input Remapping - Marek Belski and contributors
+Claude - Some code and debugging
+My Family (FX)
+
+
+
+
+
+
+Made in Godot
+(For Hackclub Terra)"

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dfj7gw4dax1s6"
+path="res://.godot/imported/Scream 2.wav-80d702b1ef20f908065eb7be60e1631d.sample"
+
+[deps]
+
+source_file="res://Sounds And Music/Scream 2.wav"
+dest_files=["res://.godot/imported/Scream 2.wav-80d702b1ef20f908065eb7be60e1631d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

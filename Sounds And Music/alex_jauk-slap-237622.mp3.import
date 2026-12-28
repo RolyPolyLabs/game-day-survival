@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bvjcihhbru6sd"
+path="res://.godot/imported/alex_jauk-slap-237622.mp3-c158f4d89ef34c442788abf20159eb35.mp3str"
+
+[deps]
+
+source_file="res://Sounds And Music/alex_jauk-slap-237622.mp3"
+dest_files=["res://.godot/imported/alex_jauk-slap-237622.mp3-c158f4d89ef34c442788abf20159eb35.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

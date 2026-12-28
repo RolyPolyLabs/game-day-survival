@@ -100,6 +100,7 @@ func attack(target: Vector2) -> void:
 	sprite.frame = 1
 	grab_everyone(target)
 	circle.hide()
+	$"../Grab".play()
 	await get_tree().create_timer(0.2, false).timeout
 
 	# 4. Swing back up and carry them away.

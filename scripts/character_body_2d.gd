@@ -63,8 +63,8 @@ func get_grabbed() -> void:
 # Called by the hand once the player is off the screen.
 func taken_away() -> void:
 	if is_in_group("player"):
-		# Normal game: start over.
-		get_tree().reload_current_scene()
+		# Normal game: show the lose screen.
+		get_tree().get_first_node_in_group("lose_screen").lose()
 	else:
 		# Two player: just remove this one. The win screen does the rest.
 		queue_free()
