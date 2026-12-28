@@ -22,6 +22,7 @@ buses/default_bus_layout="uid://g1r5e4tclguj"
 [autoload]
 
 AutoloadMusic="*uid://biurdfy2kcnij"
+Hats="*uid://begog63mn7iwk"
 
 [clean_copy_examples]
 

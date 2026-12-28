@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dwfnroikes2w0" path="res://Art/Walk_Front.png" id="3_h2yge"]
 [ext_resource type="Texture2D" uid="uid://d22y1y12p81m3" path="res://Art/Walk_Back.png" id="4_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://cove0ps2fdre6" path="res://Art/bowl_arena.png" id="5_arena"]
+[ext_resource type="Script" uid="uid://khe15n7b82f8" path="res://scripts/hat.gd" id="6_2wyq8"]
 [ext_resource type="AudioStream" uid="uid://ckon1quhjj8j4" path="res://Sounds And Music/fight_looped.wav" id="6_7mycd"]
 [ext_resource type="PackedScene" uid="uid://b74klccepwsok" path="res://scenes/bot.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://dmmgda16h8k3s" path="res://scenes/Hand.tscn" id="8_5vw27"]
@@ -245,6 +246,10 @@ modulate = Color(1, 0.80287135, 0.6587343, 1)
 sprite_frames = SubResource("SpriteFrames_4c57u")
 animation = &"walk_up"
 autoplay = "default"
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D/AnimatedSprite2D" unique_id=244179958]
+position = Vector2(0, -382.52097)
+script = ExtResource("6_2wyq8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=321422973]
 position = Vector2(-5.3496747e-13, 3.0517578e-05)

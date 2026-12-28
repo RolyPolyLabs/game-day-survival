@@ -8,6 +8,10 @@
 [ext_resource type="Texture2D" uid="uid://6avhbunmecnq" path="res://Art/settings_background.png" id="6_bg"]
 [ext_resource type="Texture2D" uid="uid://buwus6jgrlb22" path="res://Art/back_1.png" id="7_back"]
 [ext_resource type="Script" uid="uid://dixgk0hjebj7x" path="res://scripts/back_button.gd" id="8_back"]
+[ext_resource type="Script" uid="uid://khe15n7b82f8" path="res://scripts/hat.gd" id="9_hat"]
+[ext_resource type="Texture2D" uid="uid://dotmedh2pcyhn" path="res://Art/arrow_left.png" id="10_left"]
+[ext_resource type="Texture2D" uid="uid://bqpqu4w6w5ldv" path="res://Art/arrow_right.png" id="11_right"]
+[ext_resource type="Script" uid="uid://dlyha85vntrsh" path="res://scripts/hat_button.gd" id="12_hatbtn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_r6d6q"]
 atlas = ExtResource("1_5p8wc")
@@ -106,6 +110,10 @@ autoplay = "default"
 frame_progress = 0.94462377
 flip_h = true
 
+[node name="Hat" type="Sprite2D" parent="AnimatedSprite2D" unique_id=2101791451]
+position = Vector2(0, -385)
+script = ExtResource("9_hat")
+
 [node name="Label" type="Label" parent="." unique_id=2000965009]
 layout_mode = 0
 offset_left = 36.0
@@ -138,3 +146,26 @@ scale = Vector2(0.38, 0.38)
 pivot_offset = Vector2(320, 149)
 texture_normal = ExtResource("7_back")
 script = ExtResource("8_back")
+
+[node name="LastHatButton" type="TextureButton" parent="." unique_id=2101527316]
+layout_mode = 0
+offset_left = 715.0
+offset_top = 264.0
+offset_right = 915.0
+offset_bottom = 464.0
+scale = Vector2(0.34, 0.34)
+pivot_offset = Vector2(100, 100)
+texture_normal = ExtResource("10_left")
+script = ExtResource("12_hatbtn")
+direction = -1
+
+[node name="NextHatButton" type="TextureButton" parent="." unique_id=684046370]
+layout_mode = 0
+offset_left = 1013.0
+offset_top = 264.0
+offset_right = 1213.0
+offset_bottom = 464.0
+scale = Vector2(0.34, 0.34)
+pivot_offset = Vector2(100, 100)
+texture_normal = ExtResource("11_right")
+script = ExtResource("12_hatbtn")

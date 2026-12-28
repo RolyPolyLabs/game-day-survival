@@ -20,6 +20,7 @@
 [ext_resource type="Script" uid="uid://8scusu07idq7" path="res://scripts/controls_label.gd" id="19_controls"]
 [ext_resource type="Texture2D" uid="uid://8xyijdhijx16" path="res://Art/arrow_down.png" id="19_ewpan"]
 [ext_resource type="AudioStream" uid="uid://bnsiqqf3q68ye" path="res://Sounds And Music/Grab.wav" id="20_yl4kr"]
+[ext_resource type="Texture2D" uid="uid://ddwhawdtnvy4l" path="res://Art/button_shove.png" id="21_shove"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
 atlas = ExtResource("3_oyqoo")
@@ -458,6 +459,20 @@ scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("19_ewpan")
 passby_press = true
 action = "2PMove_Down"
+visibility_mode = 1
+
+[node name="Shove1" type="TouchScreenButton" parent="TouchControls" unique_id=332911983]
+position = Vector2(386, 540)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("21_shove")
+action = "1PShove"
+visibility_mode = 1
+
+[node name="Shove2" type="TouchScreenButton" parent="TouchControls" unique_id=1007697683]
+position = Vector2(666, 540)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("21_shove")
+action = "2PShove"
 visibility_mode = 1
 
 [node name="Grab" type="AudioStreamPlayer" parent="." unique_id=59376595]
