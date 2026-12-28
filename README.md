@@ -2,6 +2,8 @@
 
 GameDay SURVIVAL is a project created by Roly Poly for Hack Club's Terra.
 
+![A bowl full of crackers with a red target on some of them](docs/screenshot.png)
+
 ## Motivation
 
 Idk. I was sitting eating Cheez-Its thinking about what to create when I ran out.
