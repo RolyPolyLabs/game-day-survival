@@ -1,30 +1,35 @@
-#Game Day Survival
+# GameDay SURVIVAL
 
-Game Day SURVIVAL is a project created by Roly Poly for Hackclub's Terra
+GameDay SURVIVAL is a project created by Roly Poly for Hack Club's Terra.
 
-##Motivation:
-Idk. I was sitting eating Cheezits thinking about what to create when I ran out.
+## Motivation
 
-Mostly Hackclub Terra
+Idk. I was sitting eating Cheez-Its thinking about what to create when I ran out.
 
+Mostly Hack Club Terra.
 
+## Controls
 
-##Controls:
-
-**Mobile Controls**
-- Arrows to move
 **Keyboard**
-- WASD and Arrow Keys
-- Enter Key and Space Key to shove (ShoveVS)
 
-How to run:
-Play it here:
+- Player 1: WASD to move, Space to shove (Shove VS)
+- Player 2: Arrow keys to move, Enter to shove (Shove VS)
 
-Credits: 
+**Mobile**
+
+- Tap the arrows to move
+- Tap SHOVE to shove (Shove VS)
+
+## How to run
+
+Play it here: [link]
+
+## Credits
 
 - Made by Roly Poly
 - Sounds - Me
-- Font -  Anak Orang by Khurasan
+- Music - [who made it]
+- Font - Anak Orang by Khurasan
 - Godot Input Remapping - Marek Belski and contributors
-- Claude - Some code and debugging
-- My Family (FX)
+- Claude - Some code, art and debugging
+- My family (FX)
