@@ -7,6 +7,8 @@ extends Label
 
 
 func _ready() -> void:
+	if DisplayServer.is_touchscreen_available():
+		hide()
 	var up := key_name(controls + "Move_Up")
 	var left := key_name(controls + "Move_Left")
 	var down := key_name(controls + "Move_Down")

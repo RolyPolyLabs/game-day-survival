@@ -84,6 +84,10 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 ]
 }
 
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
 [internationalization]
 
 locale/translations=PackedStringArray("res://addons/maaacks_input_remapping/base/translations/menus_translations.en.translation", "res://addons/maaacks_input_remapping/base/translations/menus_translations.fr.translation", "res://addons/maaacks_input_remapping/base/translations/menus_translations.zh_CN.translation", "res://addons/maaacks_input_remapping/base/translations/menus_translations.zh_TW.translation")

@@ -21,6 +21,10 @@
 [ext_resource type="Script" uid="uid://d4e2otggqucjd" path="res://scripts/labelCrackers.gd" id="15_jbj1t"]
 [ext_resource type="AudioStream" uid="uid://5eb086l4cbdl" path="res://Sounds And Music/Crunch.wav" id="15_yc10j"]
 [ext_resource type="PackedScene" uid="uid://wvpqp7uv4emc" path="res://scenes/lose_screen.tscn" id="16_lose"]
+[ext_resource type="Texture2D" uid="uid://cy2pqfy1ca1d1" path="res://Art/arrow_up.png" id="22_jscy8"]
+[ext_resource type="Texture2D" uid="uid://dotmedh2pcyhn" path="res://Art/arrow_left.png" id="23_pm3ni"]
+[ext_resource type="Texture2D" uid="uid://bqpqu4w6w5ldv" path="res://Art/arrow_right.png" id="24_y6deb"]
+[ext_resource type="Texture2D" uid="uid://8xyijdhijx16" path="res://Art/arrow_down.png" id="25_og1vs"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
 atlas = ExtResource("1_ig7tw")
@@ -374,3 +378,35 @@ texture = SubResource("AtlasTexture_jkv2x")
 visible = false
 
 [node name="TouchControls" type="CanvasLayer" parent="." unique_id=1734087818]
+
+[node name="ArrowUp" type="TouchScreenButton" parent="TouchControls" unique_id=1049978901]
+position = Vector2(115, 340)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("22_jscy8")
+passby_press = true
+action = "1PMove_Up"
+visibility_mode = 1
+
+[node name="ArrowLeft" type="TouchScreenButton" parent="TouchControls" unique_id=2025430221]
+position = Vector2(15, 440)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("23_pm3ni")
+passby_press = true
+action = "1PMove_Left"
+visibility_mode = 1
+
+[node name="ArrowRight" type="TouchScreenButton" parent="TouchControls" unique_id=709442202]
+position = Vector2(215, 440)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("24_y6deb")
+passby_press = true
+action = "1PMove_Right"
+visibility_mode = 1
+
+[node name="ArrowDown" type="TouchScreenButton" parent="TouchControls" unique_id=1600411370]
+position = Vector2(115, 540)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("25_og1vs")
+passby_press = true
+action = "1PMove_Down"
+visibility_mode = 1

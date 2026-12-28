@@ -11,10 +11,15 @@
 [ext_resource type="PackedScene" uid="uid://cagcq30a5hkl4" path="res://scenes/countdown.tscn" id="10_5g7f7"]
 [ext_resource type="Script" uid="uid://d2qlguq56xdf" path="res://scripts/box_pour.gd" id="11_1tp1w"]
 [ext_resource type="PackedScene" uid="uid://f7s2li3y7ww2" path="res://scenes/win_screen_VS.tscn" id="15_1rccx"]
+[ext_resource type="Texture2D" uid="uid://cy2pqfy1ca1d1" path="res://Art/arrow_up.png" id="16_8hybf"]
 [ext_resource type="Script" uid="uid://b7g7p6bcta54u" path="res://scripts/win_screen_vs.gd" id="16_ej3qc"]
+[ext_resource type="Texture2D" uid="uid://dotmedh2pcyhn" path="res://Art/arrow_left.png" id="17_jt2ts"]
 [ext_resource type="Script" uid="uid://dgsfh2eayblew" path="res://scripts/shove_bar.gd" id="17_shove"]
 [ext_resource type="Theme" uid="uid://q36uu4fv6au7" path="res://cracker_theme.tres" id="18_theme"]
+[ext_resource type="Texture2D" uid="uid://bqpqu4w6w5ldv" path="res://Art/arrow_right.png" id="18_yu2pp"]
 [ext_resource type="Script" uid="uid://8scusu07idq7" path="res://scripts/controls_label.gd" id="19_controls"]
+[ext_resource type="Texture2D" uid="uid://8xyijdhijx16" path="res://Art/arrow_down.png" id="19_vgorf"]
+[ext_resource type="AudioStream" uid="uid://bnsiqqf3q68ye" path="res://Sounds And Music/Grab.wav" id="20_jt2ts"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
 atlas = ExtResource("3_oyqoo")
@@ -386,5 +391,74 @@ player_name = "Player 2"
 [node name="WinScreen" parent="." unique_id=2124988628 instance=ExtResource("15_1rccx")]
 visible = false
 script = ExtResource("16_ej3qc")
+
+[node name="TouchControls" type="CanvasLayer" parent="." unique_id=1143356983]
+
+[node name="ArrowUp" type="TouchScreenButton" parent="TouchControls" unique_id=1104951852]
+position = Vector2(115, 340)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("16_8hybf")
+passby_press = true
+action = "1PMove_Up"
+visibility_mode = 1
+
+[node name="ArrowLeft" type="TouchScreenButton" parent="TouchControls" unique_id=1922345504]
+position = Vector2(15, 440)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("17_jt2ts")
+passby_press = true
+action = "1PMove_Left"
+visibility_mode = 1
+
+[node name="ArrowRight" type="TouchScreenButton" parent="TouchControls" unique_id=904461904]
+position = Vector2(215, 440)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("18_yu2pp")
+passby_press = true
+action = "1PMove_Right"
+visibility_mode = 1
+
+[node name="ArrowDown" type="TouchScreenButton" parent="TouchControls" unique_id=1453314763]
+position = Vector2(115, 540)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("19_vgorf")
+passby_press = true
+action = "1PMove_Down"
+visibility_mode = 1
+
+[node name="ArrowUp2" type="TouchScreenButton" parent="TouchControls" unique_id=1301029086]
+position = Vector2(937, 340)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("16_8hybf")
+passby_press = true
+action = "2PMove_Up"
+visibility_mode = 1
+
+[node name="ArrowLeft2" type="TouchScreenButton" parent="TouchControls" unique_id=1690243963]
+position = Vector2(837, 440)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("17_jt2ts")
+passby_press = true
+action = "2PMove_Left"
+visibility_mode = 1
+
+[node name="ArrowRight2" type="TouchScreenButton" parent="TouchControls" unique_id=1529910439]
+position = Vector2(1037, 440)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("18_yu2pp")
+passby_press = true
+action = "2PMove_Right"
+visibility_mode = 1
+
+[node name="ArrowDown2" type="TouchScreenButton" parent="TouchControls" unique_id=1120947918]
+position = Vector2(937, 540)
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("19_vgorf")
+passby_press = true
+action = "2PMove_Down"
+visibility_mode = 1
+
+[node name="Grab" type="AudioStreamPlayer" parent="." unique_id=1605639921]
+stream = ExtResource("20_jt2ts")
 
 [editable path="WinScreen"]
