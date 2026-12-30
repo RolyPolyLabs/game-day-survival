@@ -4,7 +4,9 @@ GameDay SURVIVAL is a project created by Roly Poly for Hack Club's Terra.
 
 ## Description
 
-Game Day Survival is a project created for Hackclub Terra. You move slowly as a cheezit, trying to avoid hands that are trying to pick you up and eat you. Win and collect hats, changeable in the options menu on the homepage, and play (locally) against friends and try to push them into the hands. The game is playable on PC and mobile, and is open source so you can fork it and add whatever your heart desires. I please ask you credit me though. 
+Game Day Survival is a project created for Hackclub Terra. You move slowly as a cheezit, trying to avoid hands that are trying to pick you up and eat you. Win and collect hats, changeable in the options menu on the homepage, and play (locally) against friends and try to push them into the hands. 
+
+The game is playable on PC and mobile, and is open source so you can fork it and add whatever your heart desires. I please ask you credit me though. 
 
 ## How to run
 
